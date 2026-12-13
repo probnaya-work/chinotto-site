@@ -331,48 +331,49 @@ a:hover { color: #ffffff; text-decoration: underline; }
 
 .get {
   display: flex;
-  gap: 10px;
+  gap: 0 22px;
   flex-wrap: wrap;
   align-items: center;
 }
 
-.get__item {
-  height: 44px;
+.get__primary {
+  min-height: 44px;
   padding: 0 22px;
   display: inline-flex;
   align-items: center;
-  gap: 10px;
   font-size: 15px;
-  font-weight: 540;
-}
-
-.get__item--primary {
   background: var(--text-bright);
   color: var(--ground);
 }
 
-.get__item--primary:hover { background: #ffffff; color: var(--ground); text-decoration: none; }
+.get__primary:hover { background: #ffffff; color: var(--ground); text-decoration: none; }
 
-.get__item--outline {
-  border: 1px solid var(--text-dim);
-  color: var(--text-bright);
+.get__links {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: var(--text-faint);
 }
 
-.get__item--outline:hover { border-color: var(--text-bright); text-decoration: none; }
-
-.get__item--unreleased {
-  border: 1px solid var(--rule-interval);
-  color: var(--text-dim);
-  cursor: default;
-  font-weight: 540;
+.get__links a {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  padding-block: 13px;
+  color: var(--link-quiet);
+  white-space: nowrap;
 }
 
-.get__item--unreleased small {
+.get__links a:hover { color: #ffffff; }
+
+.get__links small {
   font-family: var(--font-mono);
   font-size: 10px;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   font-weight: 400;
+  color: var(--text-faint);
 }
 
 .colophon__foot {
@@ -471,9 +472,7 @@ a:hover { color: #ffffff; text-decoration: underline; }
 
   .colophon__foot { flex-direction: column; align-items: flex-start; }
 
-  .get { width: 100%; }
-
-  .get__item { flex: 1 1 auto; justify-content: center; }
+  .get { flex-direction: column; align-items: flex-start; }
 }
 
 /* The finalized palette puts qualifiers at #5f5e5a — 2.83:1 on the ground, below
