@@ -62,7 +62,7 @@
         <h1 class="page__title">privacy</h1>
         <div class="prose">
           <h2>Privacy Policy</h2>
-          <p>Last updated: 24 September 2026.</p>
+          <p>Last updated: 14 December 2026.</p>
           <p>
             This Privacy Policy covers Chinotto for Mac and Chinotto for iOS. Both are local-first
             applications: by default, your thoughts are stored on your device and are not collected
@@ -104,25 +104,25 @@
             copy of an entry, see Deleting your data below.
           </p>
 
-          <h2>Data collection</h2>
+          <h2>Usage analytics</h2>
           <p>
-            Chinotto may collect minimal anonymous usage data to understand how the product is used and
-            improve the experience.
+            If you turn on anonymous usage in Settings, Chinotto sends event names and counts to
+            understand how the app is used. Usage analytics does not include your account
+            information, entries, or search queries.
           </p>
-          <p>We do not collect:</p>
-          <ul>
-            <li>the content of your thoughts for analytics</li>
-            <li>personal information</li>
-            <li>search queries</li>
-            <li>identifiable data</li>
-          </ul>
 
           <h2>Signing in and sync</h2>
           <p>
-            Sync is optional on both apps and is enabled only when you sign in with Apple. When you
-            enable sync, your entries are transmitted and stored so they are available across your
-            devices, along with a device name and identifier so you can see and manage which
-            devices are connected.
+            Sync is optional. Depending on your version of Chinotto, you can sign in with Apple or
+            Google. Firebase Authentication uses your sign-in provider to create or access your
+            account. It stores an account identifier and may receive your email address and profile
+            name, depending on what your provider shares.
+          </p>
+          <p>
+            When you turn on sync, Firebase stores your synced entries, including text, dates, links
+            and wording history, under your account identifier. Sync also stores the name,
+            identifier and last-seen time of registered devices so you can manage them. Original
+            audio recordings stay on the device where they were captured.
           </p>
           <p>
             Sync is free on Mac. On iOS, Chinotto Pro is required to enable sync; nothing else on
@@ -151,8 +151,9 @@
           <p>
             We use Umami for anonymous, opt-in product analytics; it does not receive your entry
             content and is not used for advertising or tracking. We do not use Firebase Analytics.
-            Sign-in and sync run on Firebase; on iOS, Apple and our subscription provider process
-            your purchase and subscription status. Voice transcription uses Apple Speech, part of
+            Firebase Authentication and Cloud Firestore provide sign-in and sync. Apple and Google
+            process sign-in when you choose their respective option. On iOS, Apple and RevenueCat
+            process your purchase and subscription status. Voice transcription uses Apple Speech, part of
             iOS and macOS. In Chinotto for iOS 2.0.1 and later it runs only on your iPhone, and no
             audio reaches Apple. In the earlier versions named under Voice and transcription, when
             it uses Apple's speech recognition service, Apple processes that audio under Apple's
